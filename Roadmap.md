@@ -2,7 +2,7 @@
 This roadmap is a 6-9 month forward-looking expectation of what we plan to include in Podman Desktop.
 
 ## Mission Statement
-Podman Desktop (upstream), provides to applications developers capabilities to build, run and manage containers, in the context of targeting Kubernetes as deployment environment.
+Podman Desktop, provides to applications developers capabilities to build, run and manage containers, in the context of targeting Kubernetes as deployment environment.
 
 ## Roadmap Intro
 This roadmap is thematically tied to different areas:
