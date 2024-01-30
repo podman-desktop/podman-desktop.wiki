@@ -4,26 +4,29 @@ Pre-requisite: You will need admin privileges on both the Discord and Matrix sid
 Warning: Yes, it is possible to cross the wires and bridge channel A on one chat system to channel B on the other chat system. Don't ask me how I know 🤦🏻‍♀️  So be careful about how you do your copy/paste here. 
 
 ## #podman-desktop
-<matrix side>
-/invite @_discord_bot:t2bot.io
-!discord bridge 852634929845239818 1085121643782873118
+### matrix side
+`/invite @_discord_bot:t2bot.io`
 
-<discord side>
-!matrix approve
+`!discord bridge 852634929845239818 1085121643782873118`
+
+### discord side
+`!matrix approve`
 
 
 ## #podman-desktop-dev
-<matrix side>
-/invite @_discord_bot:t2bot.io
-!discord bridge 852634929845239818 1151903904804634744
+### matrix side
+`/invite @_discord_bot:t2bot.io`
 
-<discord side>
-!matrix approve
+`!discord bridge 852634929845239818 1151903904804634744`
+
+### discord side
+`!matrix approve`
 
 ## #podman
-<matrix side>
-/invite @_discord_bot:t2bot.io
-!discord bridge 852634929845239818 852634929845239824
+### matrix side
+`/invite @_discord_bot:t2bot.io`
 
-<discord side>
-!matrix approve
+`!discord bridge 852634929845239818 852634929845239824`
+
+### discord side
+`!matrix approve`
