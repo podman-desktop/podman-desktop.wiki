@@ -10,7 +10,7 @@ The !discord bridge command has two numbers following it. The first number is th
 
 The first number is guild, second is channel. Not too crazy.
 
-The bot creating the bridge is on the Matrix side. Its id is `@_discord_bot:t2bot.io`. Sometimes it's slow to respond so be patient. I know it's easy to say and not to do.
+The bot creating the bridge is on the Matrix side. Its id is `@_discord_bot:t2bot.io`. Sometimes it's slow to respond so be patient. I know it's easy to say and not to do. Sometimes it just won't respond. In those instances, I remove the bot from the channel (Matrix side), then re-invite it. Then try again.
 
 ## #podman-desktop
 ### matrix side
