@@ -1,6 +1,6 @@
 Sometimes the Matrix and Discord bridge breaks. It happens. Here's how to fix it.
 
-**Pre-requisite: **You will need admin privileges on both the Discord and Matrix sides of each equation. 
+**Pre-requisite:** You will need admin privileges on both the Discord and Matrix sides of each equation. 
 
 **Warning:** Yes, it is possible to cross the wires and bridge channel A on one chat system to channel B on the other chat system. Don't ask me how I know 🤦🏻‍♀️  So be careful about how you do your copy/paste here. 
 
