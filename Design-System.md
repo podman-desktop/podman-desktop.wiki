@@ -5,7 +5,8 @@
   * Inverted Main Content
   * Nav Page
   * Detail Pages
-  * 
+  * Form Page
+
 * Components
   * Title Bar
   * Global Nav
@@ -27,17 +28,31 @@
 
 ### Main Content
 
+
 ### Inverted Main Content
 
 ### Nav Page
+[Nav Page.pdf](https://github.com/containers/podman-desktop/files/15337003/Nav.Page.pdf)
+
+![NavPage](https://github.com/containers/podman-desktop/assets/87311656/631c3476-2d99-47ee-87d3-5c1353a8f95a)
+
+
 
 ### Details Pages
+
+### Form Page
+
+[Form Page.pdf](https://github.com/containers/podman-desktop/files/15337041/Form.Page.pdf)
+
+![Form Page](https://github.com/containers/podman-desktop/assets/87311656/4f6c30ef-d25c-44b1-bf89-44e85397c235)
 
 ## Components
 
 ### Title Bar
 
 ### Global Nav
+
+
   
 ### Secondary Nav
   
