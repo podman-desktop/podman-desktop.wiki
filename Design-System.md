@@ -64,6 +64,11 @@
 
 ### Checkbox
 
+[Checkbox.pdf](https://github.com/containers/podman-desktop/files/15337102/Checkbox.pdf)
+
+![Checkbox](https://github.com/containers/podman-desktop/assets/87311656/b4b5bea1-78ec-499d-a323-2c673d37e851)
+
+
 ## Buttons
 
 ### Action Button
