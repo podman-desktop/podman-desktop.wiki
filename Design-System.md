@@ -74,3 +74,7 @@
 ### Action Button
 
 ### +/- Button
+
+[+_-_Button.pdf](https://github.com/containers/podman-desktop/files/15346931/%2B_-_Button.pdf)
+
+![+_-_Button](https://github.com/containers/podman-desktop/assets/87311656/4baa4b27-1a27-4125-adc8-3a4629f22dae)
