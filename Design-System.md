@@ -39,6 +39,8 @@
 
 
 ### Details Pages
+[Details page.pdf](https://github.com/containers/podman-desktop/files/15376064/Details.page.pdf)
+![Details page](https://github.com/containers/podman-desktop/assets/87311656/dc8d8d2c-0f74-4fa9-81b4-b3817794f55b)
 
 ### Form Page
 
