@@ -32,11 +32,10 @@
 ### Inverted Main Content
 
 ### Nav Page
-[Nav Page.pdf](https://github.com/containers/podman-desktop/files/15337003/Nav.Page.pdf)
 
-![NavPage](https://github.com/containers/podman-desktop/assets/87311656/631c3476-2d99-47ee-87d3-5c1353a8f95a)
+[Nav Page.pdf](https://github.com/containers/podman-desktop/files/15389333/Nav.Page.pdf)
 
-
+![Nav Page](https://github.com/containers/podman-desktop/assets/87311656/972b0376-a030-4da4-a21e-5e0beb4578ee)
 
 ### Details Pages
 
