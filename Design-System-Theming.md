@@ -64,7 +64,11 @@
 ![Global Nav Theming](https://github.com/containers/podman-desktop/assets/87311656/ea001e43-de68-40d4-8a40-d1fab8fc2fe9)
 
 ### Secondary Nav
-  
+ 
+[Secondary Nav Theming.pdf](https://github.com/containers/podman-desktop/files/15389619/Secondary.Nav.Theming.pdf)
+
+![Secondary Nav Theming](https://github.com/containers/podman-desktop/assets/87311656/31aa2786-7484-489e-aafa-2e0285ef8ad8)
+
 ### Status Bar
 
 ## Inputs
