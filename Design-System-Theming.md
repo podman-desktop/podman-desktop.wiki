@@ -53,6 +53,10 @@
 
 ### Title Bar
 
+[Titlebar Theming.pdf](https://github.com/containers/podman-desktop/files/15389545/Titlebar.Theming.pdf)
+
+![Titlebar Theming](https://github.com/containers/podman-desktop/assets/87311656/00081937-0c0f-4bd6-92c4-7332987a12eb)
+
 ### Global Nav
 
 
