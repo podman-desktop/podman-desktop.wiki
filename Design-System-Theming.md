@@ -59,8 +59,10 @@
 
 ### Global Nav
 
+[Global Nav Theming.pdf](https://github.com/containers/podman-desktop/files/15389592/Global.Nav.Theming.pdf)
 
-  
+![Global Nav Theming](https://github.com/containers/podman-desktop/assets/87311656/ea001e43-de68-40d4-8a40-d1fab8fc2fe9)
+
 ### Secondary Nav
   
 ### Status Bar
