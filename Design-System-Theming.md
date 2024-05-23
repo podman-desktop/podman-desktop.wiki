@@ -79,6 +79,12 @@
 
 ### Input Field
 
+*#b00020 is a proposed error colour for lightmode
+
+[Input Field Theming.pdf](https://github.com/containers/podman-desktop/files/15415597/Input.Field.Theming.pdf)
+
+![Input Field Theming](https://github.com/containers/podman-desktop/assets/87311656/c53db2ee-76c2-4e08-88e3-b9a95402d784)
+
 ### Checkbox
 
 [Checkbox.pdf](https://github.com/containers/podman-desktop/files/15337102/Checkbox.pdf)
