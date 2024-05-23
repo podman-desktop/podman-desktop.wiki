@@ -71,6 +71,10 @@
 
 ### Status Bar
 
+[Statusbar Theming.pdf](https://github.com/containers/podman-desktop/files/15414738/Statusbar.Theming.pdf)
+
+![Statusbar Theming](https://github.com/containers/podman-desktop/assets/87311656/d2fc765f-0127-4f80-a0c7-92d6d1aecc93)
+
 ## Inputs
 
 ### Input Field
