@@ -26,10 +26,11 @@
 
 ### Dashboard
 
-### Main Content
-
-
 ### Inverted Main Content
+
+[Invert Content Theming.pdf](https://github.com/containers/podman-desktop/files/15415987/Invert.Content.Theming.pdf)
+
+![Invert Content Theming](https://github.com/containers/podman-desktop/assets/87311656/a88bf56f-099e-4cb2-85ce-b4dc0318912d)
 
 ### Nav Page
 
