@@ -12,6 +12,7 @@
   * Global Nav
   * Secondary Nav
   * Status Bar
+  * Connection Status
 
 * Inputs
   * Input Field
@@ -75,6 +76,12 @@
 [Statusbar Theming.pdf](https://github.com/containers/podman-desktop/files/15414738/Statusbar.Theming.pdf)
 
 ![Statusbar Theming](https://github.com/containers/podman-desktop/assets/87311656/d2fc765f-0127-4f80-a0c7-92d6d1aecc93)
+
+### Connection Status
+
+[Conncetion Status.pdf](https://github.com/user-attachments/files/15969858/Conncetion.Status.pdf)
+
+![Conncetion Status](https://github.com/containers/podman-desktop/assets/87311656/1e86a1c3-bec7-44c8-add9-d7cd1ad3b802)
 
 ## Inputs
 
