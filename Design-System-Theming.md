@@ -35,9 +35,9 @@
 
 ### Nav Page
 
-[Nav Page.pdf](https://github.com/containers/podman-desktop/files/15389333/Nav.Page.pdf)
+[Table.pdf](https://github.com/user-attachments/files/16027344/Table.pdf)
 
-![Nav Page](https://github.com/containers/podman-desktop/assets/87311656/972b0376-a030-4da4-a21e-5e0beb4578ee)
+![Table](https://github.com/containers/podman-desktop/assets/87311656/0de603cf-75e1-465d-8490-27b04288f4d7)
 
 ### Details Pages
 
