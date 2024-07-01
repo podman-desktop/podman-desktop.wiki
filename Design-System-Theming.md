@@ -6,6 +6,8 @@
   * Nav Page
   * Detail Pages
   * Form Page
+  * Settings
+     * Preferences
 
 * Components
   * Title Bar
@@ -30,9 +32,9 @@
 
 ### Inverted Main Content
 
-[Invert Content Theming.pdf](https://github.com/containers/podman-desktop/files/15415987/Invert.Content.Theming.pdf)
+[Invert Content _ Preferences Theming.pdf](https://github.com/user-attachments/files/16054144/Invert.Content._.Preferences.Theming.pdf)
 
-![Invert Content Theming](https://github.com/containers/podman-desktop/assets/87311656/a88bf56f-099e-4cb2-85ce-b4dc0318912d)
+![Invert Content _ Preferences Theming](https://github.com/containers/podman-desktop/assets/87311656/d98d37be-c6f1-4547-82f3-f3803246e590)
 
 ### Nav Page
 
@@ -51,6 +53,12 @@
 [Form Page.pdf](https://github.com/containers/podman-desktop/files/15337041/Form.Page.pdf)
 
 ![Form Page](https://github.com/containers/podman-desktop/assets/87311656/4f6c30ef-d25c-44b1-bf89-44e85397c235)
+
+## Settings 
+
+### Preferences
+
+[Same as inverted content page](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#inverted-main-content)
 
 ## Components
 
