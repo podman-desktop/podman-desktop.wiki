@@ -22,7 +22,7 @@
 * Buttons
   * Action Button
   * +/- Button
-
+  * Toggle
   
 ## Pages 
 
@@ -116,3 +116,8 @@
 
 ![+_-_Button](https://github.com/containers/podman-desktop/assets/87311656/4baa4b27-1a27-4125-adc8-3a4629f22dae)
 
+### Toggle
+
+[Toggle.pdf](https://github.com/user-attachments/files/16052886/Toggle.pdf)
+
+![Toggle](https://github.com/containers/podman-desktop/assets/87311656/73a0f1f1-fef7-4479-948b-60317d381154)
