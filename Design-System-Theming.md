@@ -17,6 +17,7 @@
 * Inputs
   * Input Field
   * Checkbox
+  * Dropdown
 
 * Buttons
   * Action Button
@@ -99,6 +100,11 @@
 
 ![Checkbox](https://github.com/containers/podman-desktop/assets/87311656/b4b5bea1-78ec-499d-a323-2c673d37e851)
 
+### Dropdown
+
+[Dropdown.pdf](https://github.com/user-attachments/files/16051094/Dropdown.pdf)
+
+![Dropdown](https://github.com/containers/podman-desktop/assets/87311656/7d65b8b4-6e95-491d-947a-37db99dd76b2)
 
 ## Buttons
 
@@ -109,3 +115,4 @@
 [+_-_Button.pdf](https://github.com/containers/podman-desktop/files/15346931/%2B_-_Button.pdf)
 
 ![+_-_Button](https://github.com/containers/podman-desktop/assets/87311656/4baa4b27-1a27-4125-adc8-3a4629f22dae)
+
