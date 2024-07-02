@@ -21,6 +21,7 @@
   * [Input Field](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#input-field)
   * [Checkbox](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#checkbox)
   * [Dropdown](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#dropdown)
+  * [Modals](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#modals)
 
 * [Buttons](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#buttons)
   * [Action Button](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#action-button)
@@ -122,6 +123,12 @@
 [Dropdown.pdf](https://github.com/user-attachments/files/16051094/Dropdown.pdf)
 
 ![Dropdown](https://github.com/containers/podman-desktop/assets/87311656/7d65b8b4-6e95-491d-947a-37db99dd76b2)
+
+### Modals
+
+[Modal Dialog.pdf](https://github.com/user-attachments/files/16070597/Modal.Dialog.pdf)
+
+![Modal Dialog](https://github.com/containers/podman-desktop/assets/87311656/4caacf0c-f810-4970-8254-1a066f5aad3b)
 
 ## Buttons
 
