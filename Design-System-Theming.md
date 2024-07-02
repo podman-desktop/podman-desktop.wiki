@@ -1,31 +1,31 @@
 # Master
-* Pages
-  * Dashboard
-  * Main Content
-  * Inverted Main Content
-  * Nav Page
-  * Detail Pages
-  * Form Page
-  * Settings
-     * Preferences
+* [Pages](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#pages)
+  * [Dashboard](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#dashboard)
+  * [Main Content](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#nav-page)
+  * [Inverted Main Content](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#inverted-main-content)
+  * [Nav Page](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#nav-page)
+  * [Detail Pages](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#details-pages)
+  * [Form Page](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#form-page)
+  * [Settings](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#settings)
+     * [Preferences](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#preferences)
 
-* Components
-  * Title Bar
-  * Global Nav
-  * Secondary Nav
-  * Status Bar
-  * Connection Status
-  * Tooltip
+* [Components](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#components)
+  * [Title Bar](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#title-bar)
+  * [Global Nav](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#global-nav)
+  * [Secondary Nav](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#secondary-nav)
+  * [Status Bar](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#status-bar)
+  * [Connection Status](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#connection-status)
+  * [Tooltip](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#tooltip)
 
-* Inputs
-  * Input Field
-  * Checkbox
-  * Dropdown
+* [Inputs](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#inputs)
+  * [Input Field](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#input-field)
+  * [Checkbox](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#checkbox)
+  * [Dropdown](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#dropdown)
 
-* Buttons
-  * Action Button
-  * +/- Button
-  * Toggle
+* [Buttons](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#buttons)
+  * [Action Button](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#action-button)
+  * [+/- Button](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#--button)
+  * [Toggle](https://github.com/containers/podman-desktop/wiki/Design-System-Theming#toggle)
   
 ## Pages 
 
