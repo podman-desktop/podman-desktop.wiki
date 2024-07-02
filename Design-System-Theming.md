@@ -31,6 +31,8 @@
 
 ### Dashboard
 
+### Main Content
+
 ### Inverted Main Content
 
 [Invert Content _ Preferences Theming.pdf](https://github.com/user-attachments/files/16054144/Invert.Content._.Preferences.Theming.pdf)
