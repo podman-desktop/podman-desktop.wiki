@@ -15,6 +15,7 @@
   * Secondary Nav
   * Status Bar
   * Connection Status
+  * Tooltip
 
 * Inputs
   * Input Field
@@ -91,6 +92,12 @@
 [Conncetion Status.pdf](https://github.com/user-attachments/files/15969858/Conncetion.Status.pdf)
 
 ![Conncetion Status](https://github.com/containers/podman-desktop/assets/87311656/1e86a1c3-bec7-44c8-add9-d7cd1ad3b802)
+
+### Tooltip
+
+[Tooltip Theming.pdf](https://github.com/user-attachments/files/16065692/Tooltip.Theming.pdf)
+
+![Tooltip Theming](https://github.com/containers/podman-desktop/assets/87311656/444bef62-51f8-4f2a-9d4c-332f61210e29)
 
 ## Inputs
 
