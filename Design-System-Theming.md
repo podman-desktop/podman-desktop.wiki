@@ -126,9 +126,9 @@
 
 ### Modals
 
-[Modal Dialog.pdf](https://github.com/user-attachments/files/16070597/Modal.Dialog.pdf)
+[Modal Dialog.pdf](https://github.com/user-attachments/files/16708192/Modal.Dialog.pdf)
 
-![Modal Dialog](https://github.com/containers/podman-desktop/assets/87311656/4caacf0c-f810-4970-8254-1a066f5aad3b)
+![Modal Dialog](https://github.com/user-attachments/assets/ef76abf1-e83a-4230-b277-6c7e93e0ae63)
 
 ## Buttons
 
