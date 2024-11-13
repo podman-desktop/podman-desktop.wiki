@@ -43,8 +43,8 @@ When developers are building containers, they need the ability to quickly get in
 - Improved Logs view
 - Click to start container
 - Container security helper
-    - Keeping image up-to-date, free from CVEs
-    - Hints and recommendations
+  - Keeping image up-to-date, free from CVEs
+  - Hints and recommendations
 - Support for Podman Quadlets
 - SBOM Generation
 
